@@ -1,0 +1,15 @@
+# Flutter 编译产物
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 临时文件
+_analyze.txt
+analyze.txt
