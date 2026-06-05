@@ -110,7 +110,15 @@ class _HelloHomePageState extends State<HelloHomePage> {
         backgroundColor: cs.inversePrimary,
         centerTitle: true,
       ),
-      body: Center(
+      body: Container(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [Color(0xFFE8EAF6), Color(0xFFF3E5F5), Color(0xFFFCE4EC)],
+          ),
+        ),
+        child: Center(
         child: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
           child: Column(
@@ -207,8 +215,8 @@ class _HelloHomePageState extends State<HelloHomePage> {
               ),
             ],
           ),
-        ),
-      ),
+        ), // Center
+      ), // Container
 
       // ── 打卡按钮 ──
       floatingActionButton: FloatingActionButton.extended(
